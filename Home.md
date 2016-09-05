@@ -23,7 +23,10 @@ PHP 库学习的文档整理
 - [第三方包](https://github.com/siluzhou-pku/StudyWiki/wiki/Monolog_%E7%9B%8A%E5%A4%84)
 
 ## Smarty
-- []()
-- []()
-- []()
-- []()
+- [README](https://github.com/siluzhou-pku/StudyWiki/wiki/Smarty_README)
+- [COMPOSER_RELEASE_NOTES](https://github.com/siluzhou-pku/StudyWiki/wiki/Smarty_COMPOSER_RELEASE_NOTES)
+
+## ParseDown
+- [扩展和相关库](https://github.com/siluzhou-pku/StudyWiki/wiki/ParseDown_%E6%89%A9%E5%B1%95%E5%92%8C%E7%9B%B8%E5%85%B3%E5%BA%93)
+- [辅导：准备开始](https://github.com/siluzhou-pku/StudyWiki/wiki/ParseDown_%E8%BE%85%E5%AF%BC%EF%BC%9A%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B)
+- [辅导：创建扩展](https://github.com/siluzhou-pku/StudyWiki/wiki/ParseDown_%E8%BE%85%E5%AF%BC%EF%BC%9A%E5%88%9B%E5%BB%BA%E6%89%A9%E5%B1%95)
